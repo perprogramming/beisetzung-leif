@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Leif Bernhardt – Burial &amp; Gathering</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #1c1c1e;
+      color: #e8e4df;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+      text-align: center;
+    }
+
+    /* Hero */
+    .photo-wrap {
+      margin-bottom: 36px;
+    }
+
+    .photo {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid #3a3a3a;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .name {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 2rem;
+      font-weight: normal;
+      letter-spacing: 0.04em;
+      color: #e8e4df;
+      margin-bottom: 10px;
+    }
+
+    .dates {
+      font-size: 0.875rem;
+      color: #888;
+      letter-spacing: 0.12em;
+    }
+
+    /* Separator */
+    .sep {
+      width: 48px;
+      height: 1px;
+      background-color: #363636;
+      margin: 44px auto;
+    }
+
+    /* Section label */
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #5a5a5a;
+      margin-bottom: 18px;
+    }
+
+    /* Event block */
+    .event-title {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 1.5rem;
+      font-weight: normal;
+      color: #d8d4cf;
+      margin-bottom: 6px;
+    }
+
+    .event-meta {
+      font-size: 0.9rem;
+      color: #9a9694;
+      line-height: 2;
+    }
+
+    .event-meta a {
+      color: #9a9694;
+      text-decoration: none;
+      border-bottom: 1px solid #3a3a3a;
+    }
+
+    .event-meta a:hover {
+      color: #c8c4bf;
+      border-color: #666;
+    }
+
+    /* Schedule */
+    .schedule {
+      list-style: none;
+      text-align: left;
+      display: inline-block;
+      width: 100%;
+      max-width: 440px;
+      margin-top: 6px;
+    }
+
+    .schedule li {
+      display: flex;
+      gap: 20px;
+      padding: 11px 0;
+      border-bottom: 1px solid #262626;
+      align-items: baseline;
+    }
+
+    .schedule li:first-child {
+      border-top: 1px solid #262626;
+    }
+
+    .s-time {
+      flex: 0 0 130px;
+      font-size: 0.825rem;
+      color: #666;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .s-desc {
+      font-size: 0.9rem;
+      color: #c8c4bf;
+    }
+
+    .s-desc a {
+      color: #9a9694;
+      text-decoration: none;
+      border-bottom: 1px solid #3a3a3a;
+    }
+
+    .s-desc a:hover {
+      color: #c8c4bf;
+      border-color: #666;
+    }
+
+    /* Directions */
+    .directions-place {
+      font-size: 0.9rem;
+      color: #9a9694;
+      margin-bottom: 24px;
+      line-height: 1.8;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border: 1px solid #404040;
+      background: transparent;
+      color: #b8b4af;
+      text-decoration: none;
+      font-size: 0.825rem;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: #707070;
+      color: #e8e4df;
+    }
+
+    .btn svg {
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+
+    /* Language switch */
+    .lang-switch {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      z-index: 10;
+    }
+
+    .lang-switch a {
+      text-decoration: none;
+      font-size: 1.5rem;
+      opacity: 0.45;
+      transition: opacity 0.15s ease;
+      line-height: 1;
+    }
+
+    .lang-switch a:hover {
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 72px;
+      color: #3e3e3e;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 480px) {
+      .name { font-size: 1.625rem; }
+      .photo { width: 180px; height: 180px; }
+      .s-time { flex: 0 0 108px; }
+      .container { padding: 56px 20px 72px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="lang-switch">
+    <a href="familie.html" title="Auf Deutsch">🇩🇪</a>
+  </div>
+
+  <div class="container">
+
+    <!-- Hero -->
+    <div class="photo-wrap">
+      <img class="photo" src="resourcen/leif.jpeg" alt="Leif Bernhardt">
+    </div>
+
+    <h1 class="name">Leif Bernhardt</h1>
+    <p class="dates">14 December 1981 &ndash; 13 March 2026</p>
+
+    <div class="sep"></div>
+
+    <!-- Burial -->
+    <p class="section-label">Burial</p>
+    <h2 class="event-title">Saturday, 9 May 2026</h2>
+    <p class="event-meta">
+      FriedWald Lohmar-Heide<br>
+      Andachtsplatz 2
+    </p>
+
+    <div class="sep"></div>
+
+    <!-- Schedule -->
+    <p class="section-label">Programme</p>
+    <ul class="schedule">
+      <li>
+        <span class="s-time">by 11:00 am</span>
+        <span class="s-desc">Arrival</span>
+      </li>
+      <li>
+        <span class="s-time">11:00 am</span>
+        <span class="s-desc">
+          Welcome &amp; Memorial Address<br>
+          <a href="https://www.leonieloewenstark.com/" target="_blank" rel="noopener">Leonie Loewenstark</a>
+        </span>
+      </li>
+      <li>
+        <span class="s-time">approx. 11:20 am</span>
+        <span class="s-desc">Walk to the tree together</span>
+      </li>
+      <li>
+        <span class="s-time">approx. 11:30 am</span>
+        <span class="s-desc">Burial at the tree</span>
+      </li>
+      <li>
+        <span class="s-time">approx. 11:45 am</span>
+        <span class="s-desc">Gathering concludes</span>
+      </li>
+    </ul>
+
+    <div class="sep"></div>
+
+    <!-- Directions -->
+    <p class="section-label">Directions</p>
+    <p class="directions-place">
+      Car Park 2 &middot; Franzhäuschen<br>
+      53797 Lohmar, Germany
+    </p>
+    <div class="btn-group">
+      <a class="btn" href="https://maps.app.goo.gl/A1WSBXdGQzCrG2CB8" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        Open in Google Maps
+      </a>
+      <a class="btn" href="resourcen/Anfahrtsskizze_LOH.pdf" download>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Directions map (PDF)
+      </a>
+    </div>
+
+    <div class="sep"></div>
+
+    <!-- Afterwards -->
+    <p class="section-label">Afterwards</p>
+    <h2 class="event-title">Gathering at Per &amp; family's home</h2>
+    <p class="event-meta">
+      Rotdornweg 15 &middot; 53177 Bonn, Germany
+    </p>
+
+    <ul class="schedule" style="margin-top: 24px;">
+      <li>
+        <span class="s-time">approx. 12:00 pm</span>
+        <span class="s-desc">Drive to Bonn</span>
+      </li>
+      <li>
+        <span class="s-time">approx. 12:30 pm</span>
+        <span class="s-desc">Gathering at Per &amp; family's home</span>
+      </li>
+    </ul>
+
+    <div style="margin-top: 28px;">
+      <div class="btn-group">
+        <a class="btn" href="https://maps.app.goo.gl/ir1yXZT22fw3DiWN6" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          Open in Google Maps
+        </a>
+      </div>
+    </div>
+
+    <footer>The Bernhardt Family</footer>
+
+  </div>
+</body>
+</html>
